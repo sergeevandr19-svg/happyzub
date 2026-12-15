@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HappyZub — стоматология в Астрахани</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="container top-bar">
+        <img src="img/logo.png" alt="HappyZub" class="logo" onclick="showPage('home')">
+        <span class="phone">+7 (000) 000 00 00</span>
+        <button class="btn" onclick="showPage('booking')">Записаться</button>
+    </div>
+    <nav class="container">
+        <a href="#" data-page="services">Все услуги</a>
+        <a href="#" onclick="scrollToSection('implant-card'); return false;">Имплантация</a>
+        <a href="#" onclick="scrollToSection('ortho-card'); return false;">Ортодонтия</a>
+        <a href="#" data-page="doctors">Врачи</a>
+        <a href="#" data-page="prices">Цены</a>
+    </nav>
+</header>
+<main class="container">
+    <div class="page active" id="home">
+        <section class="hero">
+            <p class="small">Клиника "HappyZub"</p>
+            <h1>Стоматология<br>в Астрахани</h1>
+            <div class="hero-text">
+                <h3>Бесплатная консультация стоматолога</h3>
+                <p>Узнайте, какие варианты лечения вам подходят и сколько будет стоить каждый этап.</p>
+                <p class="note">Консультация гнатолога оплачивается отдельно.</p>
+            </div>
+            <button class="btn btn-big" onclick="showPage('booking')">Записаться на консультацию</button>
+            <a href="#" class="link" onclick="showPage('prices'); return false;">Рассчитать стоимость</a>
+        </section>
+        <section class="directions" id="directions">
+            <p class="small">Главные направления</p>
+            <h2>Имплантация<br>и ортодонтия</h2>
+            <a href="#" class="link right" onclick="showPage('services'); return false;">Все направления</a>
+            <div class="cards">
+                <div class="card" id="implant-card">
+                    <img src="img/bonies2.png" alt="Имплантация зубов">
+                    <p class="small">Восстановление зубов</p>
+                    <h3>Имплантация зубов</h3>
+                    <p>От отсутствующего зуба до коронки — понятный план и смета по этапам</p>
+                    <div class="card-buttons">
+                        <button onclick="showPage('prices')">Один зуб</button>
+                        <button onclick="showPage('prices')">Несколько зубов</button>
+                        <button onclick="showPage('prices')">All-on-4</button>
+                        <button onclick="showPage('prices')">All-on-6</button>
+                    </div>
+                </div>
+                <div class="card" id="ortho-card">
+                    <img src="img/bonies1.png" alt="Ортодонтия">
+                    <p class="small">Эстетика и прикус</p>
+                    <h3>Ортодонтия</h3>
+                    <p>Брекеты или элайнеры? Сравните два сценария для своего прикуса</p>
+                    <div class="card-buttons">
+                        <button onclick="showPage('prices')">Брекеты</button>
+                        <button onclick="showPage('prices')">Элайнеры</button>
+                        <button class="wide" onclick="showPage('prices')">Детская ортодонтия</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="why">
+            <h2>Почему выбирают нас?</h2>
+            <p>Мы создали клинику, в которой лечение зубов проходит без страха и боли.</p>
+            <div class="why-item">
+                <img src="img/iron.png" alt="Безопасность">
+                <div>
+                    <h3>Безопасность и стерильность</h3>
+                    <p>Используем только сертифицированные материалы и проходим строгий контроль стерильности на каждом этапе лечения.</p>
+                </div>
+            </div>
+            <div class="why-item">
+                <img src="img/tools.png" alt="Оборудование">
+                <div>
+                    <h3>Современное оборудование</h3>
+                    <p>Цифровая диагностика и инновационные технологии позволяют проводить лечение точно, быстро и безболезненно.</p>
+                </div>
+            </div>
+            <div class="why-item">
+                <img src="img/des.png" alt="Специалисты">
+                <div>
+                    <h3>Опытные специалисты</h3>
+                    <p>Наши врачи — профессионалы с многолетним стажем, которые регулярно проходят повышение квалификации.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+    <div class="page" id="doctors">
+        <div class="page-header">
+            <img src="img/logo.png" alt="HappyZub" class="logo-small">
+            <h1>Врачи "HappyZub" в Астрахани</h1>
+        </div>
+        <div class="doctors-list">
+            <div class="doctor">
+                <img src="img/vrach1.png" alt="Божко Артем Витальевич">
+                <p class="doctor-desc">Директор сети стоматологий «Апполония», врач-стоматолог общей практики, стоматолог-ортопед</p>
+                <h3>Божко Артем Витальевич</h3>
+                <button class="btn" onclick="showPage('booking')">Записаться к врачу</button>
+            </div>
+            <div class="doctor">
+                <img src="img/vrach2.png" alt="Никишин Дмитрий Игоревич">
+                <p class="doctor-desc">Врач-стоматолог хирург, имплантолог, ортопед</p>
+                <h3>Никишин Дмитрий Игоревич</h3>
+                <button class="btn" onclick="showPage('booking')">Записаться к врачу</button>
+            </div>
+            <div class="doctor">
+                <img src="img/vrach3.png" alt="Зубарь Георгий Геннадьевич">
+                <p class="doctor-desc">Врач-стоматолог</p>
+                <h3>Зубарь Георгий Геннадьевич</h3>
+                <button class="btn" onclick="showPage('booking')">Записаться к врачу</button>
+            </div>
+        </div>
+        <section class="booking">
+            <div class="booking-text">
+                <h2>Начните с заботы о себе.</h2>
+                <p>Выберите удобный филиал и оставьте контакт.<br>Мы начнём с вашего вопроса.</p>
+                <p class="phone">+7 (000) 000 00 00</p>
+                <p>Можно записаться по телефону</p>
+            </div>
+            <form class="booking-form" id="bookingForm">
+                <h2>Записаться на прием</h2>
+                <label>Ваше имя *</label>
+                <input type="text" id="name" required>
+                <label>Телефон *</label>
+                <input type="tel" id="phone" placeholder="+7 000 000 00 00" required>
+                <label>Направление</label>
+                <select id="direction">
+                    <option>Консультация</option>
+                    <option>Имплантация</option>
+                    <option>Ортодонтия</option>
+                </select>
+                <label class="checkbox">
+                    <input type="checkbox" required> Даю согласие на обработку персональных данных для обратного звонка и записи.
+                </label>
+                <button type="submit" class="btn btn-big">Оставить заявку</button>
+                <p id="formMessage"></p>
+            </form>
+        </section>
+    </div>
+    <div class="page" id="prices">
+        <div class="page-header">
+            <img src="img/logo.png" alt="HappyZub" class="logo-small">
+            <h1>Цены</h1>
+        </div>
+        <table>
+            <tr>
+                <th>Название услуги</th>
+                <th>Цена</th>
+            </tr>
+            <tr><td>Профессиональная гигиена полости рта и зубов</td><td>— 5 300 ₽</td></tr>
+            <tr><td>Лечение кариеса с помощью материалов из фотополимеров (1 зуб)</td><td>— 3 500 ₽</td></tr>
+            <tr><td>Внутрикостная дентальная имплантация</td><td>— 40 000 ₽</td></tr>
+            <tr><td>Ортодонтическое лечение с применением элайнеров на две челюсти</td><td>— 300 000 ₽</td></tr>
+            <tr><td>Внутрикостная дентальная имплантация по методу Все-на-4</td><td>— 170 000 ₽</td></tr>
+            <tr><td>Восстановление зуба вкладками, виниром, полукоронкой Emax</td><td>— 25 000 ₽</td></tr>
+            <tr><td>Лечение пульпита (1 зуб)</td><td>— 4 500 ₽</td></tr>
+            <tr><td>Установка аквасплинта</td><td>— 20 000 ₽</td></tr>
+            <tr><td>Панорамный снимок зубов</td><td>— 2 000 ₽</td></tr>
+        </table>
+        <section class="booking">
+            <div class="booking-text">
+                <h2>Начните с заботы о себе.</h2>
+                <p>Выберите удобный филиал и оставьте контакт.<br>Мы начнём с вашего вопроса.</p>
+                <p class="phone">+7 (000) 000 00 00</p>
+                <p>Можно записаться по телефону</p>
+            </div>
+            <form class="booking-form" id="bookingForm2">
+                <h2>Записаться на прием</h2>
+                <label>Ваше имя *</label>
+                <input type="text" id="name2" required>
+                <label>Телефон *</label>
+                <input type="tel" id="phone2" placeholder="+7 000 000 00 00" required>
+                <label>Направление</label>
+                <select id="direction2">
+                    <option>Консультация</option>
+                    <option>Имплантация</option>
+                    <option>Ортодонтия</option>
+                </select>
+                <label class="checkbox">
+                    <input type="checkbox" required> Даю согласие на обработку персональных данных для обратного звонка и записи.
+                </label>
+                <button type="submit" class="btn btn-big">Оставить заявку</button>
+                <p id="formMessage2"></p>
+            </form>
+        </section>
+    </div>
+    <div class="page" id="services">
+        <div class="page-header">
+            <img src="img/logo.png" alt="HappyZub" class="logo-small">
+            <h1>Все услуги</h1>
+        </div>
+        <div class="services-text">
+            <p>В клинике HappyZub доступны следующие направления:</p>
+            <ul>
+                <li>Имплантация зубов (один зуб, несколько зубов, All-on-4, All-on-6)</li>
+                <li>Ортодонтия (брекеты, элайнеры, детская ортодонтия)</li>
+                <li>Лечение кариеса и пульпита</li>
+                <li>Профессиональная гигиена полости рта</li>
+                <li>Протезирование (виниры, вкладки, полукоронки Emax)</li>
+                <li>Панорамный снимок зубов</li>
+            </ul>
+        </div>
+    </div>
+    <div class="page" id="implant">
+        <div class="page-header">
+            <img src="img/logo.png" alt="HappyZub" class="logo-small">
+            <h1>Имплантация зубов</h1>
+        </div>
+        <div class="services-text">
+            <p>Восстановление зубов от отсутствующего зуба до коронки — понятный план и смета по этапам.</p>
+            <ul>
+                <li>Один зуб</li>
+                <li>Несколько зубов</li>
+                <li>All-on-4</li>
+                <li>All-on-6</li>
+            </ul>
+            <button class="btn btn-big" onclick="showPage('prices')">Перейти к ценам</button>
+        </div>
+    </div>
+
+    <!-- ОРТОДОНТИЯ -->
+    <div class="page" id="ortho">
+        <div class="page-header">
+            <img src="img/logo.png" alt="HappyZub" class="logo-small">
+            <h1>Ортодонтия</h1>
+        </div>
+        <div class="services-text">
+            <p>Брекеты или элайнеры? Сравните два сценария для своего прикуса.</p>
+            <ul>
+                <li>Брекеты</li>
+                <li>Элайнеры</li>
+                <li>Детская ортодонтия</li>
+            </ul>
+            <button class="btn btn-big" onclick="showPage('prices')">Перейти к ценам</button>
+        </div>
+    </div>
+
+    <!-- ЗАПИСЬ -->
+    <div class="page" id="booking">
+        <section class="booking">
+            <div class="booking-text">
+                <h2>Начните с заботы о себе.</h2>
+                <p>Выберите удобный филиал и оставьте контакт.<br>Мы начнём с вашего вопроса.</p>
+                <p class="phone">+7 (000) 000 00 00</p>
+                <p>Можно записаться по телефону</p>
+            </div>
+
+            <form class="booking-form" id="bookingForm3">
+                <h2>Записаться на прием</h2>
+                <label>Ваше имя *</label>
+                <input type="text" id="name3" required>
+                <label>Телефон *</label>
+                <input type="tel" id="phone3" placeholder="+7 000 000 00 00" required>
+                <label>Направление</label>
+                <select id="direction3">
+                    <option>Консультация</option>
+                    <option>Имплантация</option>
+                    <option>Ортодонтия</option>
+                </select>
+                <label class="checkbox">
+                    <input type="checkbox" required> Даю согласие на обработку персональных данных для обратного звонка и записи.
+                </label>
+                <button type="submit" class="btn btn-big">Оставить заявку</button>
+                <p id="formMessage3"></p>
+            </form>
+        </section>
+    </div>
+
+</main>
+
+<footer>
+    <div class="container footer-inner">
+        <div>
+            <p>С вниманием к вашей улыбке.</p>
+            <img src="img/logo.png" alt="HappyZub" class="footer-logo" onclick="showPage('home')">
+        </div>
+        <div>
+            <h3>Адрес:</h3>
+            <p>г. Астрахань, ул. Кирова, д. 42, офис 1</p>
+            <h3>Email:</h3>
+            <p>info@happyzub.ru</p>
+            <h3>Телефон:</h3>
+            <p>+7 (000) 000 00 00</p>
+        </div>
+        <p class="copyright">© 2026</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
